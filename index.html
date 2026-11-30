@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vinutha M V — Software Engineering, Backend Development and DevOps portfolio." />
+  <title>Vinutha M V | Software Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">Vinutha<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">SOFTWARE ENGINEERING · BACKEND · DEVOPS</p>
+          <h1>Hi, I'm <span>Vinutha M V</span>.</h1>
+          <p class="hero-copy">
+            I build backend applications and REST APIs with Java and Spring Boot.
+            I'm interested in scalable services, microservices, and DevOps automation.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">Explore my projects</a>
+            <a class="button secondary" href="https://github.com/vinuthamv-31/vinutha-portfolio" target="_blank" rel="noopener">GitHub portfolio ↗</a>
+          </div>
+          <div class="quick-facts">
+            <span>Java & Spring Boot</span><span>REST APIs</span><span>Docker</span><span>Git & GitHub</span>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <div class="avatar" aria-hidden="true">VM</div>
+          <h2>Vinutha M V</h2>
+          <p>Software Engineering / DevOps Intern applicant</p>
+          <div class="hero-card-line"></div>
+          <a href="mailto:vinuthavirupaksh31@gmail.com">vinuthavirupaksh31@gmail.com</a>
+          <a href="tel:+916360682372">+91 63606 82372</a>
+          <p class="location">Bengaluru, India</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">INTRODUCTION</p>
+        <h2>About me</h2>
+      </div>
+      <p class="about-text">
+        MCA student with hands-on experience developing backend REST APIs and microservices using Java,
+        Spring Boot, and MySQL. I have a foundation in Data Structures, Algorithms, and Object-Oriented
+        Programming, with experience using Docker, Git/GitHub, debugging, and Agile development practices.
+        I am interested in backend engineering, DevOps automation, and building scalable software solutions.
+      </p>
+    </section>
+
+    <section class="section soft-section" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">WHAT I WORK WITH</p>
+          <h2>Technical skills</h2>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card"><h3>Programming</h3><p>Java, C/C++, Python, SQL, JavaScript</p></article>
+          <article class="skill-card"><h3>Backend engineering</h3><p>Spring Boot, Spring Security, JWT, Spring Data JPA/Hibernate, REST APIs, OpenFeign, Eureka, FastAPI</p></article>
+          <article class="skill-card"><h3>DevOps & tools</h3><p>Docker, Git, GitHub</p></article>
+          <article class="skill-card"><h3>Databases & core CS</h3><p>MySQL, OOP, Data Structures and Algorithms, Operating Systems, Networking Fundamentals</p></article>
+          <article class="skill-card"><h3>Development practices</h3><p>SDLC, Agile, debugging, troubleshooting, technical documentation</p></article>
+          <article class="skill-card learning"><h3>Currently learning</h3><p>Kubernetes, CI/CD fundamentals, GitHub Actions, build and deployment automation, JUnit, Mockito, Postman, AWS fundamentals</p></article>
+        </div>
+        <p class="note">Learning topics are shown separately and are not presented as professional production experience.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2>Featured projects</h2>
+        <p class="section-intro">A selection of academic and development projects. Add your individual repository and demo URLs when they are ready.</p>
+      </div>
+
+      <article class="project-card featured-project">
+        <div class="project-topline"><span class="project-number">01</span><span class="project-type">Backend · API · Docker</span></div>
+        <h3>AI-Driven Landslide Displacement Forecasting and Early Warning System (DeepSlide)</h3>
+        <p>Developed a Python-based LSTM forecasting model for landslide displacement risk. Built a FastAPI backend and Streamlit dashboard, and containerized the backend using Docker.</p>
+        <ul>
+          <li>Worked on backend API development, debugging, and application integration.</li>
+          <li>Used Git and GitHub for version control and project collaboration.</li>
+          <li>Prepared the backend for deployment using Docker.</li>
+        </ul>
+        <div class="tags"><span>Python</span><span>LSTM</span><span>FastAPI</span><span>Streamlit</span><span>Docker</span><span>GitHub</span></div>
+        <a class="text-link" href="https://github.com/vinuthamv-31/vinutha-portfolio" target="_blank" rel="noopener">View portfolio repository ↗</a>
+        <p class="placeholder-tip">Optional: add a screenshot of the dashboard in <code>assets/</code> and place it in this project card.</p>
+      </article>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-topline"><span class="project-number">02</span><span class="project-type">Java · Database</span></div>
+          <h3>Company Order Receiving App</h3>
+          <p>Developed a Java application using JDBC and MySQL, applying Object-Oriented Programming principles and database operations.</p>
+          <div class="tags"><span>Java</span><span>JDBC</span><span>MySQL</span><span>OOP</span></div>
+          <p class="placeholder-tip">Add the direct GitHub repository link when available.</p>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span class="project-number">03</span><span class="project-type">Frontend · API integration</span></div>
+          <h3>Healthcare Patient Dashboard</h3>
+          <p>Developed an interactive dashboard using React and Chart.js, integrating REST APIs to retrieve and display structured data.</p>
+          <div class="tags"><span>React</span><span>Chart.js</span><span>REST APIs</span></div>
+          <p class="placeholder-tip">Add the direct GitHub repository link when available.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section soft-section" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">PRACTICAL EXPERIENCE</p>
+          <h2>Internship experience</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-date">October 2025 – January 2026</span>
+            <h3>Java Full Stack Development Intern</h3>
+            <p class="company">Amdox Technologies</p>
+            <ul>
+              <li>Developed backend REST APIs for a Task Management System using Java, Spring Boot, Spring Data JPA/Hibernate, and MySQL.</li>
+              <li>Implemented authentication and authorization using Spring Security and JWT.</li>
+              <li>Built microservice-style components using OpenFeign and Eureka, with email notifications and PDF report generation.</li>
+              <li>Performed application debugging and troubleshooting during development; used Git and GitHub for version control.</li>
+            </ul>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">October 2025 – December 2025</span>
+            <h3>Data Science and Analytics Intern</h3>
+            <p class="company">Amdox Technologies</p>
+            <ul>
+              <li>Developed Python data-processing pipelines using Pandas and NumPy; performed data validation and quality checks.</li>
+              <li>Conducted exploratory data analysis and used Git/GitHub for version control and technical documentation.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-heading">
+        <p class="eyebrow">ACADEMIC BACKGROUND</p>
+        <h2>Education & certifications</h2>
+      </div>
+      <div class="education-grid">
+        <article class="education-card">
+          <span class="timeline-date">2024 – 2026</span>
+          <h3>Master of Computer Applications (MCA)</h3>
+          <p>CMR University, Bengaluru</p>
+          <strong>CGPA: 8.94</strong>
+        </article>
+        <article class="education-card">
+          <span class="timeline-date">2021 – 2024</span>
+          <h3>Bachelor of Computer Applications (BCA)</h3>
+          <p>Bapuji Institute of Hi-Tech Education, Davangere</p>
+          <strong>CGPA: 8.89</strong>
+        </article>
+      </div>
+      <div class="cert-list">
+        <h3>Certifications</h3>
+        <p>Python for Data Science – IBM · Microsoft Excel – Microsoft · Python – Simplilearn · Data Science and Analytics – HP LIFE · Joy of Computing Using Python – NPTEL</p>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Interested in working together?</h2>
+        <p>Feel free to reach out about software engineering, backend development, or internship opportunities.</p>
+        <div class="hero-actions">
+          <a class="button light-button" href="mailto:vinuthavirupaksh31@gmail.com">Email me</a>
+          <a class="button outline-light" href="https://www.linkedin.com/in/vinutha-m-v-70868a2a4" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="button outline-light" href="https://github.com/vinuthamv-31" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Vinutha M V</span>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
